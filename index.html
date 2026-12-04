@@ -1,127 +1,275 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Website Designer for Small Businesses in South Africa | CS Nova</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Design & Limited Offers | CS Nova Digital Studio</title>
+  <meta name="description" content="CS Nova Digital Studio builds websites for South African businesses. Explore limited offers for landing pages, online stores, bookings, redesign and maintenance.">
   <link rel="stylesheet" href="css/style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <script src="https://js.paystack.co/v1/inline.js"></script>
-
-
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap">
+  <script src="js/main.js" defer></script>
 </head>
-
 <body>
-<a href="#core" class="floating-cta">View Packages</a>
-
-<canvas id="particles"></canvas>
-
-<!-- PREVIEW MODAL -->
-<div id="previewModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.9); z-index:2000;">
-  
-  <button onclick="closePreview()" 
-          style="position:absolute; top:20px; right:20px; padding:10px 15px;">
-    Close
-  </button>
-
-  <iframe id="previewFrame"
-          style="width:90%; height:90%; margin:5% auto; display:block; border:none; border-radius:10px;">
-  </iframe>
-
-</div>
-
-<div class="space-glow"></div>
-
-  <!-- NAVBAR -->
   <header class="navbar">
-    <div class="logo">
+    <a class="logo" href="index.html" aria-label="CS Nova Digital Studio home">
       <img src="assets/logo.png" alt="CS Nova Digital Studio">
-    </div>
-
-    <div class="menu-toggle" id="menuToggle">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-
-    <nav id="navMenu">
-      <a href="#services">Services</a>
-      <a href="#templates">Layouts</a>
-      <a href="#about">About</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#contact" class="btn">Get Started</a>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="navMenu" aria-label="Main navigation">
+      <a href="#services">Offers</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="layouts.html">Layouts</a>
+      <a href="#contact" class="btn">Get started</a>
     </nav>
   </header>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container hero-inner">
-      <div class="hero-visual">
-        <h1>Website Designer for Small Businesses in South Africa</h1>
-        <p>
-        We provide small business website design in South Africa for service-based businesses like plumbers, construction companies, and local trades. Our websites help you get more calls, WhatsApp messages, and customers.
-        </p>
-        <div class="hero-buttons">
-          <a href="#core" class="btn">View Website Packages</a>
-          <a href="meter.html" class="btn-outline">
-            Test Your Business Strength
-          </a>
+  <main>
+    <section class="hero offer-hero">
+      <div class="container offer-hero-inner">
+        <div>
+          <p class="offer-kicker">Limited offers</p>
+          <h1>Websites for South African businesses</h1>
+          <p>Launch a website from R300, sell online, or give your current site a fresh look.</p>
+          <div class="offer-actions">
+            <a class="btn" href="#services">Browse offers</a>
+            <a class="btn-outline" href="portfolio.html">See our work</a>
+          </div>
         </div>
+        <img class="offer-hero-image" src="assets/website-offer.webp" width="502" height="560" alt="A business website preview on desktop and mobile">
       </div>
-    </div>
-  </section>
+    </section>
 
-<section class="section">
-  <div class="container">
-    <h2>Small Business Website Design in South Africa</h2>
+    <section class="section offer-catalogue" id="services">
+      <div class="container" id="core">
+        <h2>Find the right offer</h2>
+        <p>Pay 50% to start your project. The remaining balance is due after you review the work and confirm it’s complete.</p>
+        <nav class="offer-categories" aria-label="Offer categories">
+        <a href="#offer-group-1">Websites &amp; web applications</a>
+        <a href="#offer-group-2">Website maintenance</a>
+        <a href="#offer-group-3">Website redesign</a>
+        </nav>
+      <section class="offer-group" id="offer-group-1">
+        <h3>Websites &amp; web applications</h3>
+        <div class="offer-grid">
+          <article class="offer-card">
+            <h4>Landing Page Website</h4>
+            <p class="offer-price">R300</p>
+            <ul>
+              <li>One-page website</li>
+              <li>Business introduction</li>
+              <li>Services and contact details</li>
+              <li>WhatsApp button</li>
+              <li>Mobile-friendly design</li>
+              <li>.co.za domain included</li>
+              <li>Free hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Landing%20Page%20Website%20limited%20offer%20at%20R300.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Landing Page Website on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Business Website</h4>
+            <p class="offer-price">R400</p>
+            <ul>
+              <li>One-page website</li>
+              <li>WhatsApp integration</li>
+              <li>Basic SEO</li>
+              <li>Professional design</li>
+              <li>Domain included</li>
+              <li>5 mailboxes with one year of email hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Business%20Website%20limited%20offer%20at%20R400.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Business Website on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Multi-Page Business Website</h4>
+            <p class="offer-price">R600</p>
+            <ul>
+              <li>4–6 pages</li>
+              <li>Home, About, Services, Gallery and Contact</li>
+              <li>WhatsApp integration</li>
+              <li>Basic SEO</li>
+              <li>Professional design</li>
+              <li>Domain included</li>
+              <li>5 mailboxes with one year of email hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Multi-Page%20Business%20Website%20limited%20offer%20at%20R600.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Multi-Page Business Website on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>E-Commerce Website</h4>
+            <p class="offer-price">R1,500</p>
+            <ul>
+              <li>Product catalogue</li>
+              <li>Shopping cart and checkout</li>
+              <li>Payment gateway</li>
+              <li>Order management</li>
+              <li>Delivery options</li>
+              <li>Domain included</li>
+              <li>5 mailboxes with one year of email hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20E-Commerce%20Website%20limited%20offer%20at%20R1%2C500.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about E-Commerce Website on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Restaurant &amp; Ordering Website</h4>
+            <p class="offer-price">R800</p>
+            <ul>
+              <li>Digital menu</li>
+              <li>Food gallery</li>
+              <li>WhatsApp ordering</li>
+              <li>Location and opening hours</li>
+              <li>Optional online payments</li>
+              <li>Domain included</li>
+              <li>5 mailboxes with one year of email hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Restaurant%20%26%20Ordering%20Website%20limited%20offer%20at%20R800.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Restaurant &amp; Ordering Website on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Booking &amp; Appointment Website</h4>
+            <p class="offer-price">R1,000</p>
+            <ul>
+              <li>Appointment calendar</li>
+              <li>Booking forms</li>
+              <li>Available time slots</li>
+              <li>Email notifications</li>
+              <li>Booking management</li>
+              <li>Domain included</li>
+              <li>5 mailboxes with one year of email hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Booking%20%26%20Appointment%20Website%20limited%20offer%20at%20R1%2C000.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Booking &amp; Appointment Website on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Directory &amp; Listing Website</h4>
+            <p class="offer-price">R1,500</p>
+            <ul>
+              <li>Property or business listings</li>
+              <li>Search and filters</li>
+              <li>Individual listing pages</li>
+              <li>Enquiry forms</li>
+              <li>Listing management</li>
+              <li>Domain included</li>
+              <li>5 mailboxes with one year of email hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Directory%20%26%20Listing%20Website%20limited%20offer%20at%20R1%2C500.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Directory &amp; Listing Website on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Membership &amp; Learning Website</h4>
+            <p class="offer-price">R1,900</p>
+            <ul>
+              <li>User registration and login</li>
+              <li>Member dashboard</li>
+              <li>Restricted content</li>
+              <li>Courses and lessons</li>
+              <li>Subscriptions</li>
+              <li>Domain included</li>
+              <li>5 mailboxes with one year of email hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Membership%20%26%20Learning%20Website%20limited%20offer%20at%20R1%2C900.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Membership &amp; Learning Website on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Custom Web Application</h4>
+            <p class="offer-price">R3,800</p>
+            <ul>
+              <li>Custom functionality</li>
+              <li>User accounts</li>
+              <li>Databases</li>
+              <li>Admin dashboards</li>
+              <li>Automated workflows</li>
+              <li>Third-party integrations</li>
+              <li>Domain included</li>
+              <li>5 mailboxes with one year of email hosting</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Custom%20Web%20Application%20limited%20offer%20at%20R3%2C800.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Custom Web Application on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+        </div>
+      </section>
+      <section class="offer-group" id="offer-group-2">
+        <h3>Website maintenance</h3>
+        <div class="offer-grid">
+          <article class="offer-card">
+            <h4>Basic Website Maintenance</h4>
+            <p class="offer-price">R100</p>
+            <ul>
+              <li>Website health checks</li>
+              <li>Basic error checks</li>
+              <li>Minor text corrections</li>
+              <li>Contact information updates</li>
+              <li>Website link checks</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Basic%20Website%20Maintenance%20limited%20offer%20at%20R100.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Basic Website Maintenance on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Standard Website Maintenance</h4>
+            <p class="offer-price">R200<span>/month</span></p>
+            <ul>
+              <li>Everything in Basic</li>
+              <li>Basic performance checks</li>
+              <li>Up to two small content updates</li>
+              <li>Backup checks where supported</li>
+              <li>Image replacements</li>
+              <li>Broken link checks</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Standard%20Website%20Maintenance%20limited%20offer%20at%20R200/month.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Standard Website Maintenance on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Premium Website Maintenance</h4>
+            <p class="offer-price">R300<span>/month</span></p>
+            <ul>
+              <li>Everything in Standard</li>
+              <li>Monthly website report</li>
+              <li>Up to five small content updates</li>
+              <li>Priority support</li>
+              <li>Monthly performance review</li>
+              <li>Security and software update checks where supported</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Premium%20Website%20Maintenance%20limited%20offer%20at%20R300/month.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Premium Website Maintenance on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+        </div>
+      </section>
+      <section class="offer-group" id="offer-group-3">
+        <h3>Website redesign</h3>
+        <div class="offer-grid">
+          <article class="offer-card">
+            <h4>Basic Website Redesign</h4>
+            <p class="offer-price">R300<span>/month</span></p>
+            <ul>
+              <li>Existing layout improvements</li>
+              <li>Minor content adjustments</li>
+              <li>Colour and font updates</li>
+              <li>Image refresh</li>
+              <li>Improved mobile responsiveness</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Basic%20Website%20Redesign%20limited%20offer%20at%20R300/month.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Basic Website Redesign on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Professional Website Redesign</h4>
+            <p class="offer-price">R600<span>/month</span></p>
+            <ul>
+              <li>Complete visual redesign</li>
+              <li>Basic SEO improvements</li>
+              <li>Improved navigation</li>
+              <li>Updated calls to action</li>
+              <li>Page restructuring</li>
+              <li>Improved mobile experience</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Professional%20Website%20Redesign%20limited%20offer%20at%20R600/month.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Professional Website Redesign on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+          <article class="offer-card">
+            <h4>Advanced Website Redesign</h4>
+            <p class="offer-price">R1,400<span>/month</span></p>
+            <ul>
+              <li>Complete website overhaul</li>
+              <li>SEO migration considerations</li>
+              <li>New website structure</li>
+              <li>E-commerce or booking improvements</li>
+              <li>Advanced functionality improvements</li>
+              <li>Improved user experience</li>
+            </ul>
+            <a class="btn" href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99m%20interested%20in%20the%20Advanced%20Website%20Redesign%20limited%20offer%20at%20R1%2C400/month.%20Please%20send%20me%20the%20next%20steps." aria-label="Ask about Advanced Website Redesign on WhatsApp">Enquire on WhatsApp</a>
+          </article>
+        </div>
+      </section>
+      </div>
+    </section>
 
-    <p>
-    If you are looking for a website designer for your small business in South Africa, CS Nova builds clean, mobile-friendly websites designed to generate leads and grow your business.
-    </p>
-
-    <p>
-    We specialize in websites for plumbers, electricians, construction companies, and service-based businesses that rely on calls and WhatsApp enquiries.
-    </p>
-
-    <h3>What You Get:</h3>
-    <ul>
-      <li>✔ Mobile-friendly website design</li>
-      <li>✔ WhatsApp integration</li>
-      <li>✔ Fast-loading pages</li>
-      <li>✔ SEO-ready structure</li>
-    </ul>
-  </div>
-</section>
-
-  <!-- TRUST STRIP -->
-  <section class="trust">
-    <span>✔ Structured Growth</span>
-    <span>✔ Conversion-Focused</span>
-    <span>✔ Automation Ready</span>
-    <span>✔ SEO & Visibility</span>
-    <span>✔ Long-Term Partnership</span>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2>About CS Nova</h2>
-      <p>
-        CS Nova Digital Studio is a growth-focused digital development company 
-        operating as a private company. We build structured digital systems — not just websites.
-      </p>
-      <p>
-        We believe a business should improve in every aspect when it goes online:
-        visibility, conversion, operational efficiency, and scalability.
-      </p>
-      <p>
-        Using websites as the foundation, we partner with businesses to guide continuous 
-        digital growth — ensuring technology becomes a practical system for measurable progress.
-      </p>
-    </div>
-  </section>
-
-  <!-- PORTFOLIO -->
   <section class="section">
     <div class="container">
       <h2>Featured Live Websites</h2>
@@ -130,19 +278,19 @@
       <div class="cards portfolio-grid">
 
         <div class="portfolio-card">
-          <img src="assets/portfolio/plumbing.png" alt="">
+          <img src="assets/portfolio/plumbing.png" loading="lazy" alt="">
           <h3>Just Plumbing Solutions</h3>
           <a href="https://justplumbingsolutions.netlify.app/" target="_blank" class="btn">Visit Website</a>
         </div>
 
         <div class="portfolio-card">
-          <img src="assets/portfolio/sakhiksasa.png" alt="">
+          <img src="assets/portfolio/sakhiksasa.png" loading="lazy" alt="">
           <h3>Sakhiksasa Foundation</h3>
           <a href="https://sakhiksasafoundation.org/" target="_blank" class="btn">Visit Website</a>
         </div>
 
         <div class="portfolio-card">
-          <img src="assets/portfolio/onthego.png" alt="">
+          <img src="assets/portfolio/onthego.png" loading="lazy" alt="">
           <h3>On The Go Construction</h3>
           <a href="https://www.onthegoconstruction.co.za" target="_blank" class="btn">Visit Website</a>
         </div>
@@ -150,200 +298,11 @@
       </div>
 
       <br>
-      <a href="portfolio.html" class="btn">View Full Portfolio (50+)</a>
+      <a href="portfolio.html" class="btn">View Full Portfolio</a>
     </div>
   </section>
 
-  <!-- SERVICES -->
-  <section id="services" class="section">
-    <div class="container">
-      <h2>The Nova Growth Framework™</h2>
-      <p>Every website is built as a structured growth system — not just an online presence.</p>
-
-      <div class="cards">
-
-        <div class="card">
-          <h3>Presence (Foundation)</h3>
-          <p>Clean, fast, mobile-first websites with strategic messaging and trust signals.</p>
-        </div>
-
-        <div class="card">
-          <h3>Conversion (Revenue)</h3>
-          <p>High-converting calls-to-action, lead capture systems, and WhatsApp integration.</p>
-        </div>
-
-        <div class="card">
-          <h3>Automation (Efficiency)</h3>
-          <p>Automated replies, workflows, and booking systems that save operational time.</p>
-        </div>
-
-        <div class="card">
-          <h3>Visibility (Traffic)</h3>
-          <p>SEO fundamentals, Google indexing, analytics setup, and structured search visibility.</p>
-        </div>
-
-        <div class="card">
-          <h3>Scalability (Future-Proofing)</h3>
-          <p>Modular architecture, stable hosting, and clear upgrade paths for sustainable growth.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CORE PACKAGES -->
-<section id="core" class="section dark">
-  <div class="container">
-
-    <h2>CORE Website Packages</h2>
-    <p>Structured entry-level systems designed to launch your business professionally and fast.</p>
-
-    <!-- Compare Toggle -->
-    <div class="compare-toggle">
-      <button onclick="toggleCompare()" class="btn-outline">
-        Compare All Features
-      </button>
-    </div>
-
-    <div class="cards pricing-grid">
-
-      <!-- STARTER -->
-      <div class="card pricing-card">
-        <h3>Starter Launch</h3>
-        <p class="price">R500 <span>once-off</span></p>
-
-        <p class="package-desc">
-          Perfect for businesses that want a simple, shareable online presence for Facebook, WhatsApp, and business cards.
-        </p>
-
-        <ul>
-          <li>✔ 1-page professional website</li>
-          <li>✔ Mobile-friendly</li>
-          <li>✔ WhatsApp click-to-chat button</li>
-          <li>✔ Services & contact info</li>
-          <li>✔ Facebook page link</li>
-          <li>✔ Hosted online (shareable link)</li>
-          <li>✔ Delivery in 48–72 hours</li>
-        </ul>
-
-        <a href="layouts.html" class="btn" onclick="selectPackage('Starter Launch', 'R500')">Select Layout</a>
-      </div>
-
-
-      <!-- MOST POPULAR -->
-      <div class="card pricing-card highlight popular">
-        <div class="badge">MOST POPULAR</div>
-
-        <h3>Professional Presence</h3>
-        <p class="price">R800 <span>once-off</span></p>
-
-        <p class="package-desc">
-          Ideal for businesses that want a professional website with their own domain name and stronger credibility.
-        </p>
-
-        <ul>
-          <li>✔ Custom domain setup</li>
-          <li>✔ 1-page professional website</li>
-          <li>✔ Mobile-friendly</li>
-          <li>✔ WhatsApp button</li>
-          <li>✔ Services section</li>
-          <li>✔ Contact details</li>
-          <li>✔ Basic SEO setup</li>
-          <li>✔ Delivery in 3–5 days</li>
-        </ul>
-
-        <a href="layouts.html" class="btn" onclick="selectPackage('Professional Presence', 'R800')">Select Layout</a>
-      </div>
-
-
-      <!-- BUSINESS -->
-      <div class="card pricing-card">
-        <h3>Business Authority</h3>
-        <p class="price">R1,500 <span>once-off</span></p>
-
-        <p class="package-desc">
-          Designed for established businesses that want to build trust, authority, and attract more customers.
-        </p>
-
-        <ul>
-          <li>✔ Custom domain setup</li>
-          <li>✔ 4–6 pages (Home, About, Services, Gallery, Contact)</li>
-          <li>✔ Mobile-friendly & modern design</li>
-          <li>✔ WhatsApp chat button</li>
-          <li>✔ Contact form</li>
-          <li>✔ Google Maps integration</li>
-          <li>✔ Facebook integration</li>
-          <li>✔ Delivery in 5–7 days</li>
-        </ul>
-
-        <a href="layouts.html" class="btn" onclick="selectPackage('Business Authority', 'R1,500')">Select Layout</a>
-      </div>
-
-    </div>
-
-    <!-- CARE PLAN -->
-    <div class="care-plan">
-      <h3>Optional Growth Care Plan</h3>
-      <p class="price">R250 <span>per month</span></p>
-
-      <p class="package-desc">
-        Continuous support and optimization to keep your website secure, updated, and stress-free.
-      </p>
-
-      <ul>
-        <li>✔ Minor text & image updates</li>
-        <li>✔ Website backups</li>
-        <li>✔ Security & uptime checks</li>
-        <li>✔ WhatsApp priority support</li>
-        <li>✔ Small monthly improvements</li>
-      </ul>
-
-      <p class="care-bonus">
-        🔥 Keeps your website running smoothly while you focus on your business.
-      </p>
-    </div>
-
-    <!-- COMPARISON TABLE -->
-    <div id="comparisonTable" class="comparison hidden">
-      <table>
-        <tr>
-          <th>Feature</th>
-          <th>Starter</th>
-          <th>Professional</th>
-          <th>Business</th>
-        </tr>
-        <tr>
-          <td>Custom Domain</td>
-          <td>—</td>
-          <td>✔</td>
-          <td>✔</td>
-        </tr>
-        <tr>
-          <td>Multi-Page Website</td>
-          <td>—</td>
-          <td>—</td>
-          <td>✔</td>
-        </tr>
-        <tr>
-          <td>SEO Setup</td>
-          <td>—</td>
-          <td>✔</td>
-          <td>✔</td>
-        </tr>
-        <tr>
-          <td>Contact Form</td>
-          <td>—</td>
-          <td>—</td>
-          <td>✔</td>
-        </tr>
-      </table>
-    </div>
-
-  </div>
-</section>
-
-<!-- REVIEWS -->
-<section id="reviews" class="section dark">
+    <section id="reviews" class="section dark">
   <h2>Client Feedback</h2>
   <div class="cards">
     <div class="card review">
@@ -359,50 +318,28 @@
   </div>
 </section>
 
+    <section class="section contact-panel" id="contact">
+      <div class="container">
+        <h2>Talk to CS Nova</h2>
+        <p>Tell us what your business needs and we’ll help you choose an offer.</p>
+        <div class="offer-actions">
+          <a href="https://wa.me/27635195475?text=Hi%20CS%20Nova%2C%20I%E2%80%99d%20like%20help%20choosing%20a%20website%20offer%20for%20my%20business." class="btn">WhatsApp 063 519 5475</a>
+          <a href="mailto:info@csnova.co.za" class="btn-outline">Email CS Nova</a>
+        </div>
+        <p><a href="meter.html">Check your online presence</a></p>
+      </div>
+    </section>
+  </main>
 
-  
-
-
-
-
-
-
-
-  <!-- CONTACT -->
-  <section id="contact" class="section">
-    <div class="container">
-      <h2>Start Your Digital Growth</h2>
-      <p>
-        For service-based businesses that are starting, restructuring, or scaling.
-        Let’s build a structured system that supports measurable growth.
-      </p>
-
-      <form>
-        <input type="text" placeholder="Your Name" required>
-        <input type="tel" placeholder="Your Phone Number" required>
-        <textarea placeholder="Describe the website or system you need" required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
-    </div>
-  </section>
-
-  <a href="small-business-website-design.html">
-  Small Business Website Design
-  </a>
-
-  <a href="website-designer-for-plumbers.html">
-  Website Design for Plumbers
-  </a>
-
-  <!-- FOOTER -->
   <footer>
-    <p>
-      © 2026 CS Nova Digital Studio | A Private Company | Structured Digital Growth Systems
-      <a href="terms.html" style="color:#00c6ff;">Terms & Conditions</a> | 
-  <a href="privacy.html" style="color:#00c6ff;">Privacy Policy</a>  </footer>
-  <script data-goatcounter="https://csnovadigitalstudio.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
-
-  <script src="js/main.js"></script>
+    <p>© 2026 CS Nova Digital Studio</p>
+    <nav aria-label="Footer navigation">
+      <a href="small-business-website-design.html">Small business websites</a>
+      <a href="website-designer-for-plumbers.html">Websites for plumbers</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </footer>
+  <script data-goatcounter="https://csnovadigitalstudio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
