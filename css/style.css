@@ -1146,3 +1146,100 @@ footer > p + p { margin-top: .55rem; }
   .nova-stage::before { animation: none; }
   .btn::after { transition: none; }
 }
+
+/* The canvas stays behind translucent page surfaces and in front of the paper. */
+.starfield {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+body:has(> .starfield) > :is(main, .hero, .section, footer) {
+  position: relative;
+  z-index: 1;
+}
+
+body:has(> .starfield) .hero {
+  background: linear-gradient(115deg, #fffaf449, #efdef770);
+}
+
+body:has(> .starfield) :is(.offer-catalogue, .section.dark) {
+  background: linear-gradient(145deg, #f7f0fd50, #edf4ff53 83%);
+}
+
+body:has(> .starfield) .contact-panel {
+  background: linear-gradient(105deg, #f6e4e86e, #eaddff78);
+}
+
+.starfield-toggle {
+  position: fixed;
+  right: max(.75rem, env(safe-area-inset-right));
+  bottom: max(.65rem, env(safe-area-inset-bottom));
+  z-index: 1001;
+  min-height: 44px;
+  padding: .45rem .8rem;
+  background: #fffaf5f5;
+  color: var(--indigo);
+  border: 1px solid #cab6e4;
+  border-radius: 2rem;
+  box-shadow: 0 3px 15px #37216c20;
+  font: 600 .75rem var(--code-font);
+  cursor: pointer;
+}
+
+body:has(> .starfield) footer { padding-bottom: 4.6rem; }
+
+body:has(> .starfield) .nova-stage::before {
+  animation: nova-breathe 7s ease-in-out infinite alternate paused;
+}
+
+body:has(> .starfield) .nova-orbit {
+  animation: nova-orbit-drift 11s ease-in-out infinite alternate paused;
+}
+
+body:has(> .starfield) .nova-spark {
+  animation: nova-spark-drift 5s ease-in-out infinite alternate paused;
+}
+
+body:has(> .starfield) .nova-spark-bottom { animation-delay: -2.5s; }
+
+body:has(> .starfield) footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 48% 0%, #a971d458 0%, transparent 65%);
+  background-size: 155% 100%;
+  animation: nova-footer-drift 12s ease-in-out infinite alternate paused;
+}
+
+body.starfield-playing:has(> .starfield) .nova-orbit,
+body.starfield-playing:has(> .starfield) .nova-stage::before,
+body.starfield-playing:has(> .starfield) .nova-spark,
+body.starfield-playing:has(> .starfield) footer::before {
+  animation-play-state: running;
+}
+
+@keyframes nova-breathe {
+  from { opacity: .45; transform: translate(-7%, 2%) scale(.89); }
+  to { opacity: .92; transform: translate(7%, -3%) scale(1.14); }
+}
+
+@keyframes nova-orbit-drift {
+  from { transform: rotate(-38deg) scale(.95); }
+  to { transform: rotate(-18deg) scale(1.04); }
+}
+
+@keyframes nova-spark-drift {
+  from { opacity: .55; transform: translate(-4px, 4px) scale(.72); }
+  to { opacity: 1; transform: translate(6px, -8px) scale(1.1); }
+}
+
+@keyframes nova-footer-drift {
+  from { background-position: 0 0; }
+  to { background-position: 100% 0; }
+}
