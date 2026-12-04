@@ -12,6 +12,7 @@
   toggle.type = "button";
   document.body.append(toggle);
 
+  const heroVideo = document.getElementById("heroVideo");
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const colors = ["112,64,184", "172,52,138", "43,119,185", "107,89,192"];
   const stars = [];
@@ -186,7 +187,17 @@
     previous = 0;
     document.body.classList.toggle("starfield-playing", playing && !document.hidden);
     toggle.textContent = playing ? "Pause starfield" : "Play starfield";
-    if (playing && !document.hidden) frame = requestAnimationFrame(advance);
+    if (playing && !document.hidden) {
+      frame = requestAnimationFrame(advance);
+      if (heroVideo) {
+        if (!heroVideo.hasAttribute("src")) heroVideo.src = heroVideo.dataset.src;
+        heroVideo.play().catch(() => {
+          // The poster stays visible if the browser blocks playback.
+        });
+      }
+    } else {
+      heroVideo?.pause();
+    }
   }
 
   toggle.addEventListener("click", () => {
